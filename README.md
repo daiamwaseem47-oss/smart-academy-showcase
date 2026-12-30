@@ -31,6 +31,29 @@ https://moh4mmadd4i4m97.pythonanywhere.com/
 - Ollama / Qwen3
 
 ## Important Note
+## Customization Options
+
+The website can be customized with:
+
+- Academy name and branding
+- Logo and color scheme
+- Course names and descriptions
+- Contact information
+- Enquiry form design
+
+## What Is Included?
+
+- Website source code
+- HTML, CSS and JavaScript files
+- Flask application
+- SQLite database setup
+- Installation instructions
+
+## Additional Requirements
+
+- AI chatbot requires separate AI service configuration.
+- Hosting and domain costs are not included.
+- Additional features can be developed separately.
 AI features require a separately configured Ollama service.
 The hosted demo may not support chatbot responses.
 
