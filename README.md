@@ -59,3 +59,11 @@ The hosted demo may not support chatbot responses.
 
 ## Project Type
 Website template and educational project showcase.
+## Contact
+
+Interested in this website template?
+
+For customization, pricing and project inquiries,
+please contact me through GitHub:
+
+https://github.com/daiamwaseem47-oss
